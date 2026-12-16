@@ -4,7 +4,7 @@ Conteúdos da apresentação "Desenvolvimento baseado em Inteligência Artificia
 Referências:
 - Certificações Gratuitas em Segurança de APIs e no uso de IAs Generativas: https://au.apisec.ai/courses
 - Certificações Gratuitas no uso de soluções baseadas em IAs Generativas: https://aisec.university/courses
-- Certificações Gratuitas da Linux Foundation: 
+- Certificações Gratuitas da Linux Foundation: https://training.linuxfoundation.org/resources/?_sft_content_type=free-course
 - CNCF Landscape: https://landscape.cncf.io/
 - Kubernetes: https://kubernetes.io/
 - Docker: https://www.docker.com/
