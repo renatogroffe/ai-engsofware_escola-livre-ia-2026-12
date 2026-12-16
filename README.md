@@ -1,6 +1,8 @@
 # ai-engsofware_escola-livre-ia-2026-12
 Conteúdos da apresentação "Desenvolvimento baseado em Inteligência Artificial x Engenharia de Software: Como conciliar esses 2 mundos?". Palestra realizada em 16/12/2026, durante live promovida pela Escola Livre de Inteligência Artificial.
 
+Link da live no YouTube: **https://www.youtube.com/watch?v=QYiMvPJHKQI**
+
 Referências:
 - Certificações Gratuitas em Segurança de APIs e no uso de IAs Generativas: https://au.apisec.ai/courses
 - Certificações Gratuitas no uso de soluções baseadas em IAs Generativas: https://aisec.university/courses
