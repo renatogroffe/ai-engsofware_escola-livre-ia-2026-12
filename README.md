@@ -2,7 +2,9 @@
 Conteúdos da apresentação "Desenvolvimento baseado em Inteligência Artificial x Engenharia de Software: Como conciliar esses 2 mundos?". Palestra realizada em 16/12/2026, durante live promovida pela Escola Livre de Inteligência Artificial.
 
 Referências:
-
+- CNCF Landscape: https://landscape.cncf.io/
+- Kubernetes: https://kubernetes.io/
+- k6 (testes de carga): https://k6.io/
 - OWASP Cheat Sheet Series (dezenas de guias de segurança gratuitos, incluindo recomendações de ferramentas): https://cheatsheetseries.owasp.org/
 - OWASP Top 10 For Agentic Applications 2026: https://genai.owasp.org/top-10-for-agentic-applications-2026/
 - OWASP GenAI LLM Top 10 2026: https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/
